@@ -11,11 +11,11 @@ For example, for the solution PackageAnalyzer it generates the following graph:
 
 [[images/ico.png]]
 
-[[images/Feature01_PA_ProjectRelations.png]]
+[[images/Feature01_PA_SolutionRelations.png]]
 
 For the project docFX it generates the following graph:
 
-[[images/Feature01_docFX_ProjectRelations.png]]
+[[images/Feature01_docFX_SolutionRelations.png]]
 
 ## Building blocks for the solution
 
