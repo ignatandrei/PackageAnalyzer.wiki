@@ -4,8 +4,8 @@ This is the sidebar
 
 [[Installation]]
 
-[Project](Feature01_Project.md)
+[Project](Feature01_Project)
 
-[Package](Feature01_Package.md)
+[Package](Feature02_Package)
 
-[Commits](Feature01_Commit.md)
+[Commits](Feature03_Commit)
