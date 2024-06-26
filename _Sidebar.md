@@ -1,8 +1,8 @@
 This is the sidebar
 
-[Home](Home.md)
+[[Home]]
 
-[Installation](Installation.md)
+[[Installation]]
 
 [Project](Feature01_Project.md)
 
