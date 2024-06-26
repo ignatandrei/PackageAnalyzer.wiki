@@ -1,1 +1,1 @@
-Install from https://nuget.org/packages/netpackageanalyzerconsole
+This is the sidebar
