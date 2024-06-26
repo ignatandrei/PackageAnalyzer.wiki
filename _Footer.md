@@ -1,0 +1,1 @@
+Install from https://nuget.org/packages/netpackageanalyzerconsole
