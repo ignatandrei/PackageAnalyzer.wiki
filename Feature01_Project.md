@@ -9,6 +9,8 @@ For the solution it generates the project relations as in a mermaid graph.
 ### Examples
 For example, for the solution PackageAnalyzer it generates the following graph:
 
+[[images/ico.png]]
+
 [[images/Feature01_PA_ProjectRelations.png]]
 
 For the project docFX it generates the following graph:
