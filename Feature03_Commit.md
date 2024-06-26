@@ -1,5 +1,26 @@
 # Commit data
 
-## Commit data for all time
+## Commit data for all time for the solution
+
+You can see the commits for all time for the solution.
+
+[[images/Feature03_PA_CommitsYear.png]]
+
+## Commit data history for each project / folder
+
+You can see the commits for all time for the solution.
+
+[[images/Feature03_PA_CommitsHistory.png]]
+
+And for each year since the beginning of the solution, you can see the commits.
+
+## Commit data for each project
+
+You can see the commits for each project.
+
+
+[[images/Feature03_PA_CommitsProject.png]]
+
+See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyzer/Projects/NetPackageAnalyzerConsole/Commits
 
 
