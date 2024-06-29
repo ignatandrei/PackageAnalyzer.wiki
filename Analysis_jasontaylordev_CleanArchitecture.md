@@ -2,6 +2,7 @@
 
 ## Url : https://github.com/jasontaylordev/CleanArchitecture
 
+## summary
 
 [Number projects](pathname:///docs/Analysis/CleanArchitecture/ProjectRelation) : 9
 ([tests](pathname:///docs/Analysis/CleanArchitecture/TestProjects) : 5,
