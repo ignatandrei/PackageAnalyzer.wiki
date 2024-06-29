@@ -12,8 +12,7 @@
 [Number packages](pathname:///docs/Analysis/CleanArchitecture/DisplayAllVersions) : 231 
 ([Outdated](pathname:///docs/Analysis/CleanArchitecture/DisplayOutdatedDeprecated): 24,
 [Deprecated](pathname:///docs/Analysis/CleanArchitecture/DisplayOutdatedDeprecated): 0,
-[Major version differs](pathname:///docs/Analysis/CleanArchitecture/DisplayAllVersions) <div color='red'>14</div>
-)
+[Major version differs](pathname:///docs/Analysis/CleanArchitecture/DisplayAllVersions) <div color='red'>14</div>)
 
 
 [Total Commits](pathname:///docs/Analysis/CleanArchitecture/Commits): 239
