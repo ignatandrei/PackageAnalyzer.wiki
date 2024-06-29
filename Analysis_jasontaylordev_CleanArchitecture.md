@@ -3,8 +3,6 @@
 ## Url : https://github.com/jasontaylordev/CleanArchitecture
 
 
-:::summary
-
 [Number projects](pathname:///docs/Analysis/CleanArchitecture/ProjectRelation) : 9
 ([tests](pathname:///docs/Analysis/CleanArchitecture/TestProjects) : 5,
 [no tests](pathname:///docs/Analysis/CleanArchitecture/ProjectRelation) : 4
@@ -21,9 +19,9 @@
 [Total Commits](pathname:///docs/Analysis/CleanArchitecture/Commits): 239
 ( last commit : this year,2024)
 
-:::
 
 ## 4 Projects
+
 
 ```mermaid
 flowchart LR 
