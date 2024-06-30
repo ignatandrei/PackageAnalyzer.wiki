@@ -23,7 +23,7 @@
 
 ## 10 Projects
 
-![diagram](.images/Analysis_fullstackhero_dotnet-starter-kit-1.svg)
+![diagram](./images/Analysis_fullstackhero_dotnet-starter-kit-1.svg)
 
 ## 5 Packages with major version different
 <table>
