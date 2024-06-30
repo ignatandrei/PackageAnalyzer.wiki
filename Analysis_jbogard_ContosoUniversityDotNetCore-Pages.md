@@ -19,7 +19,7 @@
 
 [Total Commits](pathname:///docs/Analysis/ContosoUniversity/Commits): 83
 ( last commit : <Highlight color='red'>2023</Highlight>)
-:::
+
 
 ## 1 Projects
 
