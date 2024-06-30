@@ -23,102 +23,7 @@
 
 ## 10 Projects
 
-```mermaid
-flowchart LR 
-
-
-
-
-%% start project reference src\Core\Application\Application.csproj
-
-
-Application-->Domain
-
-
-Application-->Shared
-
-
-
-%% start project reference src\Core\Domain\Domain.csproj
-
-
-Domain-->Shared
-
-
-
-%% start project reference src\Host\Host.csproj
-
-
-Host-->Application
-
-
-Host-->Infrastructure
-
-
-Host-->Migrators.MSSQL
-
-
-Host-->Migrators.MySQL
-
-
-Host-->Migrators.Oracle
-
-
-Host-->Migrators.PostgreSQL
-
-
-Host-->Migrators.SqLite
-
-
-
-%% start project reference src\Infrastructure\Infrastructure.csproj
-
-
-Infrastructure-->Application
-
-
-Infrastructure-->Domain
-
-
-
-%% start project reference src\Migrators\Migrators.MSSQL\Migrators.MSSQL.csproj
-
-
-Migrators.MSSQL-->Infrastructure
-
-
-
-%% start project reference src\Migrators\Migrators.MySQL\Migrators.MySQL.csproj
-
-
-Migrators.MySQL-->Infrastructure
-
-
-
-%% start project reference src\Migrators\Migrators.Oracle\Migrators.Oracle.csproj
-
-
-Migrators.Oracle-->Infrastructure
-
-
-
-%% start project reference src\Migrators\Migrators.PostgreSQL\Migrators.PostgreSQL.csproj
-
-
-Migrators.PostgreSQL-->Infrastructure
-
-
-
-%% start project reference src\Migrators\Migrators.SqLite\Migrators.SqLite.csproj
-
-
-Migrators.SqLite-->Infrastructure
-
-
-
-%% start project reference src\Core\Shared\Shared.csproj
-
-```
+![diagram](.images/Analysis_fullstackhero_dotnet-starter-kit-1.svg)
 
 ## 5 Packages with major version different
 <table>
@@ -166,14 +71,7 @@ Migrators.SqLite-->Infrastructure
 
 ## 644 commits 
 
-```mermaid
-xychart-beta
-title "Commits per year (folder and file)"
-x-axis [2021,2022,2023]
-y-axis "" 0--> 329
-bar [329,287,28]
-bar [94,117,13]
-```
+![diagram](./images/Analysis_fullstackhero_dotnet-starter-kit-2.svg)
 
 
 
