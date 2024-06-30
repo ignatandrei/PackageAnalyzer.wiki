@@ -1,0 +1,9 @@
+# Architecture examples
+
+
+## 1. [Dotnet Ehop](./Analysis_dotnet_eShop)
+## 2. [Evolutionary Architecture](./Analysis_Evolutionary_Architecture)
+## 3. [Dotnet starter kit](./Analysis_fullstackhero_dotnet-starter-kit)
+## 4. [Clean Architecture manga](./Analysis_ivanpaulovich_clean-architecture-manga)
+## 5. [Clean Architecture](./Analysis_jasontaylordev_CleanArchitecture)
+## 6. [Contoso University DotNet Core](./Analysis_jbogard_ContosoUniversityDotNetCore-Pages)

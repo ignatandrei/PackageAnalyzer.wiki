@@ -1,4 +1,4 @@
-This is the sidebar
+# About the project
 
 [[Home]]
 
@@ -9,3 +9,7 @@ This is the sidebar
 [Package](Feature02_Package)
 
 [Commits](Feature03_Commit)
+
+# Examples
+
+## [Architecture Examples](./ArchitectureExamples) 
