@@ -23,43 +23,7 @@
 
 ## 5 Projects
 
-```mermaid
-flowchart LR 
-
-
-
-
-%% start project reference accounts-api\src\Application\Application.csproj
-
-
-Application-->Domain
-
-
-
-%% start project reference accounts-api\src\Domain\Domain.csproj
-
-
-
-%% start project reference identity-server\IdentityServer.csproj
-
-
-
-%% start project reference accounts-api\src\Infrastructure\Infrastructure.csproj
-
-
-Infrastructure-->Application
-
-
-
-%% start project reference accounts-api\src\WebApi\WebApi.csproj
-
-
-WebApi-->Application
-
-
-WebApi-->Infrastructure
-
-```
+![diagram](./images/Analysis_ivanpaulovich_clean-architecture-manga-1.svg)
 
 ## 29 Packages with major version different
 <table>
@@ -251,14 +215,7 @@ WebApi-->Infrastructure
 
 ## 103 commits 
 
-```mermaid
-xychart-beta
-title "Commits per year (folder and file)"
-x-axis [2020,2021,2023]
-y-axis "" 0--> 74
-bar [74,19,10]
-bar [49,18,10]
-```
+![diagram](./images/Analysis_ivanpaulovich_clean-architecture-manga-2.svg)
 
 
 

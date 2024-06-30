@@ -23,39 +23,7 @@
 ## 4 Projects
 
 
-```mermaid
-flowchart LR 
-
-
-
-
-%% start project reference src\Application\Application.csproj
-
-
-Application-->Domain
-
-
-
-%% start project reference src\Domain\Domain.csproj
-
-
-
-%% start project reference src\Infrastructure\Infrastructure.csproj
-
-
-Infrastructure-->Application
-
-
-
-%% start project reference src\Web\Web.csproj
-
-
-Web-->Application
-
-
-Web-->Infrastructure
-
-```
+![diagram](./images/Analysis_jasontaylordev_CleanArchitecture-1.svg)
 
 ## 14 Packages with major version different
 
@@ -160,14 +128,7 @@ Web-->Infrastructure
 
 ## 239 commits 
 
-```mermaid
-xychart-beta
-title "Commits per year (folder and file)"
-x-axis [2019,2020,2021,2022,2023,2024]
-y-axis "" 0--> 80
-bar [42,65,12,22,80,18]
-bar [22,22,5,10,55,9]
-```
+![diagram](./images/Analysis_jasontaylordev_CleanArchitecture-2.svg)
 
 
 

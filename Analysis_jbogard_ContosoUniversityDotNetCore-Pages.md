@@ -23,17 +23,7 @@
 
 ## 1 Projects
 
-```mermaid
-flowchart LR 
-
-
-
-
-%% start project reference ContosoUniversity\ContosoUniversity.csproj
-
-                ContosoUniversity
-            
-```
+![diagram](./images/Analysis_jbogard_ContosoUniversityDotNetCore-Pages-1.svg)
 
 ## 9 Packages with major version different
 <table>
@@ -105,14 +95,7 @@ flowchart LR
 
 ## 83 commits 
 
-```mermaid
-xychart-beta
-title "Commits per year (folder and file)"
-x-axis [2017,2018,2019,2020,2021,2022,2023]
-y-axis "" 0--> 24
-bar [21,24,9,18,2,8,1]
-bar [13,16,9,11,2,3]
-```
+![diagram](./images/Analysis_jbogard_ContosoUniversityDotNetCore-Pages-2.svg)
 
 
 
