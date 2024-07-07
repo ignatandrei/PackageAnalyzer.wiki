@@ -26,4 +26,6 @@ See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyz
 
 ## Most Commits per file
 
+You can see the commits for each file.
 
+[[images/Feature03_PA_MostCommitsPerFile.png]]
