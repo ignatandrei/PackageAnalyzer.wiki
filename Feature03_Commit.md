@@ -29,3 +29,9 @@ See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyz
 You can see the commits for each file.
 
 [[images/Feature03_PA_MostCommitsPerFile.png]]
+
+## Commits with most files per year
+
+You can see the commits with most files per year.
+
+[[images/Feature03_PA_MostFilesPerYear.png]]
