@@ -30,8 +30,20 @@ You can see the commits for each file.
 
 [[images/Feature03_PA_MostCommitsPerFile.png]]
 
+See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyzer/summary
+
 ## Commits with most files per year
 
 You can see the commits with most files per year.
 
 [[images/Feature03_PA_MostFilesPerYear.png]]
+
+See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyzer/summary
+
+## Commits with max files
+
+You can see the commits with max files.
+
+[[images/Feature03_PA_MaxFiles.png]]
+
+See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyzer/summary
