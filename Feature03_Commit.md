@@ -24,3 +24,6 @@ You can see the commits for each project.
 See https://ignatandrei.github.io/PackageAnalyzer/docs/Analysis/NetPackageAnalyzer/Projects/NetPackageAnalyzerConsole/Commits
 
 
+## Most Commits per file
+
+
