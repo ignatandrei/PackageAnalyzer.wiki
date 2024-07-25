@@ -13,3 +13,5 @@
 # Examples
 
 ## [Architecture Examples](./ArchitectureExamples) 
+
+## [Other Projects Examples](./OtherProjectsExamples)
