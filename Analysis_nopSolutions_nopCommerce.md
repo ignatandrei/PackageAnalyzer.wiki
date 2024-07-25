@@ -181,81 +181,67 @@ The file with most commits ( 938 ) is src\Presentation\Nop.Web\src/Presentation/
         </tr>
     </thead>
     <tbody>
-
-
-
-            <tr>
-
+    <tr>
         <td>1 </td>
                 <td>938</td>
                 <td>defaultResources.nopres.xml</td>
                 <td>D:\gth\nopCommerce\src\Presentation\Nop.Web\src/Presentation/Nop.Web/App_Data/Localization/defaultResources.nopres.xml</td>
     </tr>
             <tr>
-
         <td>2 </td>
                 <td>669</td>
                 <td>Nop.Web.csproj</td>
                 <td>D:\gth\nopCommerce\src\Presentation\Nop.Web\src/Presentation/Nop.Web/Nop.Web.csproj</td>
     </tr>
             <tr>
-
         <td>3 </td>
                 <td>528</td>
                 <td>CodeFirstInstallationService.cs</td>
                 <td>D:\gth\nopCommerce\src\Libraries\Nop.Services\src/Libraries/Nop.Services/Installation/CodeFirstInstallationService.cs</td>
     </tr>
             <tr>
-
         <td>4 </td>
                 <td>415</td>
                 <td>Nop.Core.csproj</td>
                 <td>D:\gth\nopCommerce\src\Libraries\Nop.Core\src/Libraries/Nop.Core/Nop.Core.csproj</td>
     </tr>
             <tr>
-
         <td>5 </td>
                 <td>412</td>
                 <td>CatalogController.cs</td>
                 <td>D:\gth\nopCommerce\src\Presentation\Nop.Web\src/Presentation/Nop.Web/Controllers/CatalogController.cs</td>
     </tr>
             <tr>
-
         <td>6 </td>
                 <td>389</td>
                 <td>Nop.Services.csproj</td>
                 <td>D:\gth\nopCommerce\src\Libraries\Nop.Services\src/Libraries/Nop.Services/Nop.Services.csproj</td>
     </tr>
             <tr>
-
         <td>7 </td>
                 <td>373</td>
                 <td>Nop.Admin.csproj</td>
                 <td>D:\gth\nopCommerce\src\Presentation\Nop.Web\src/Presentation/Nop.Web/Administration/Nop.Admin.csproj</td>
     </tr>
             <tr>
-
         <td>8 </td>
                 <td>365</td>
                 <td>ShoppingCartController.cs</td>
                 <td>D:\gth\nopCommerce\src\Presentation\Nop.Web\src/Presentation/Nop.Web/Controllers/ShoppingCartController.cs</td>
     </tr>
             <tr>
-
         <td>9 </td>
                 <td>356</td>
                 <td>CustomerController.cs</td>
                 <td>D:\gth\nopCommerce\src\Presentation\Nop.Web\src/Presentation/Nop.Web/Controllers/CustomerController.cs</td>
     </tr>
             <tr>
-
         <td>10 </td>
                 <td>337</td>
                 <td>InstallationService.cs</td>
                 <td>D:\gth\nopCommerce\src\Libraries\Nop.Services\src/Libraries/Nop.Services/Installation/InstallationService.cs</td>
     </tr>
             <tr>
-
         <td>11 </td>
                 <td>336</td>
                 <td>ProductService.cs</td>
