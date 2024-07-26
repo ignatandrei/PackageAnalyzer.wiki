@@ -8,3 +8,4 @@
 ## 5. [Clean Architecture](./Analysis_jasontaylordev_CleanArchitecture)
 ## 6. [Contoso University DotNet Core](./Analysis_jbogard_ContosoUniversityDotNetCore-Pages)
 ## 7. [Clean Architecture](./Analysis_nitish-kaushik_aspnetcore-webapi-clean-architecture)
+## 8. [Architecture](./Analysis_rafaelfgx_Architecture)
