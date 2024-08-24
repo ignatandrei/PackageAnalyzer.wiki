@@ -10,6 +10,8 @@
 
 [Commits](Feature03_Commit)
 
+[Public Classes](Feature04_PublicClassesProject)
+
 # Examples
 
 ## [Architecture Examples](./ArchitectureExamples) 
