@@ -14,6 +14,8 @@
 
 [Lines Public Classes](Feature05_PublicClassesWithLines)
 
+[Radar](Feature06_Radar)
+
 # Examples
 
 ## [Architecture Examples](./ArchitectureExamples) 
