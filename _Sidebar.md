@@ -12,6 +12,8 @@
 
 [Public Classes](Feature04_PublicClassesProject)
 
+[Lines Public Classes](Feature05_PublicClassesWithLines)
+
 # Examples
 
 ## [Architecture Examples](./ArchitectureExamples) 
