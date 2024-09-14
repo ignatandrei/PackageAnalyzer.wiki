@@ -1,5 +1,5 @@
 # Radar
 
 
-![diagram](./images/Radar.png)
+![diagram](./images/radar.png)
 
