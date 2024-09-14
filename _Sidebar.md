@@ -16,6 +16,8 @@
 
 [Radar](Feature06_Radar)
 
+[Commits per year and folder](Feature06_CommitsPerYearAndFolder)
+
 # Examples
 
 ## [Architecture Examples](./ArchitectureExamples) 
