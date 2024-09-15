@@ -21,7 +21,4 @@ Along with the graph, it also generates
 
 If you want to see how it looks like, you can see how he analyses himself  at  [Analyzer](https://ignatandrei.github.io/PackageAnalyzer/) 
 
-See now the [Installation](Installation.md) page to install it as a local tool.
-
-
-
+See now the [Installation](Installation) page to install it as a local tool.
