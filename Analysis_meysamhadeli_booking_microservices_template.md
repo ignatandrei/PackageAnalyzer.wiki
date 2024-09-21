@@ -21,7 +21,7 @@
 [Assembly with most references](pathname:///docs/Analysis/booking-microservices-sample/summaryProjectReferences)
 : BuildingBlocks 245
 
-        [Most public classes](pathname:///docs/Analysis/booking-microservices-sample/summaryPublicClasses)
+[Most public classes](pathname:///docs/Analysis/booking-microservices-sample/summaryPublicClasses)
 :BuildingBlocks 116
 
 
