@@ -11,3 +11,4 @@
 ## 8. [Architecture](./Analysis_rafaelfgx_Architecture)
 ## 9. [Clean Architecture App Template ](./Analysis_Physiqube_summary)
 ## 10. [Clean Architecture](./Analysis_ardalis_CleanArchitecture)
+## 11. [Clean Architecture TODO](./Analysis_ardalis_CleanArchitecture_TODO)
