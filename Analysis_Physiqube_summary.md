@@ -19,7 +19,7 @@
 [Assembly with most references](pathname:///docs/Analysis/Physiqube/summaryProjectReferences)
 : Physicube.Application 103
 
-        [Most public classes](pathname:///docs/Analysis/Physiqube/summaryPublicClasses)
+[Most public classes](pathname:///docs/Analysis/Physiqube/summaryPublicClasses)
 :Physicube.Application 36
 
 
@@ -29,52 +29,10 @@
 The commit with max files ( 28  ) is sha cefd7c6c9a4b13b88b6e92fb238ebff6c1fbe2e1 on 2024 September 15 )
 
 The file with most commits ( 1 ) is D:\gth\cleanArchitectureTemplate\Physicube.Application\Physicube.Application/Abstractions/DataAbstractions/IActivityRepository.cs
-:::
 
 ## 5 Projects
 
-```mermaid
-flowchart LR 
-
-
-
-
-%% start project reference Physicube.Application\Physicube.Application.csproj
-
-
-Physicube.Application-->Physiqube.Domain
-
-
-
-%% start project reference Physiqube.API\Physiqube.API.csproj
-
-
-Physiqube.API-->Physicube.Application
-
-
-Physiqube.API-->Physiqube.Infrastructure.Data
-
-
-
-%% start project reference Physiqube.Common\Physiqube.Common.csproj
-
-                Physiqube.Common
-            
-
-
-%% start project reference Physiqube.Domain\Physiqube.Domain.csproj
-
-
-Physiqube.Domain-->Physiqube.Common
-
-
-
-%% start project reference Physiqube.Infrastructure.Data\Physiqube.Infrastructure.Data.csproj
-
-
-Physiqube.Infrastructure.Data-->Physicube.Application
-
-```
+![diagram](./images/Analysis_Physiqube_summary-1.png)
 
 ## 2 Packages with major version different
 <table>
@@ -108,23 +66,7 @@ Physiqube.Infrastructure.Data-->Physicube.Application
 
 
         
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 200
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "Public class per project"
-x-axis [Physicube.Application,Physiqube.Common,Physiqube.API,Physiqube.Infrastructure.Data,Physiqube.Domain]
-y-axis "" 0--> 36
-bar [36,6,5,4,1]
-```
+![diagram](./images/Analysis_Physiqube_summary-2.png)
 
 
 
@@ -133,23 +75,7 @@ bar [36,6,5,4,1]
 
 
         
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 200
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "Public methods per class"
-x-axis [Physicube.Application,Physiqube.API,Physiqube.Infrastructure.Data,Physiqube.Common,Physiqube.Domain]
-y-axis "" 0--> 683
-bar [683,101,74,52,7]
-```
+![diagram](./images/Analysis_Physiqube_summary-3.png)
 
 
 
@@ -158,23 +84,7 @@ bar [683,101,74,52,7]
 
 
         
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 400
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "Public methods per class"
-x-axis [Distance,Height,Speed,Weight,IActivityRepository,ActivitiesController,ActivityRepository,LogCyclingActivity,GetActivityLog,LogRunningActivity,LogWalkingActivity,ChangeAthleteBasicInfo,AthleteBasicInfo,ChangeAthleteBodyInfo,AthleteBodyInfo]
-y-axis "" 0--> 8
-bar [8,8,8,8,7,7,7,6,6,6,6,6,6,6,6]
-```
+![diagram](./images/Analysis_Physiqube_summary-4.png)
 
 
 ## Lines summary
@@ -182,46 +92,14 @@ bar [8,8,8,8,7,7,7,6,6,6,6,6,6,6,6]
 ### Assemblies with most lines in public classses
 
 
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 200
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "Number lines in public class per assembly"
-x-axis [Physicube.Application,Physiqube.Common,Physiqube.API,Physiqube.Infrastructure.Data,Physiqube.Domain]
-y-axis "" 0--> 460
-bar [460,427,250,225,30]
-```
+![diagram](./images/Analysis_Physiqube_summary-5.png)
 
 
 
 ### Public Classes with most lines
 
 
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 400
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "Number lines per public class"
-x-axis [ActivityRepository,Distance,Weight,Speed,Height,RegisterHandler,WebApplicationExtensions,ActivitiesController,AthleteRepository,AthletesController,LogCyclingActivityHandler,IdentityService,LogWalkingActivityHandler,LogRunningActivityHandler,LoginHandler]
-y-axis "" 0--> 128
-bar [128,105,98,96,95,82,82,63,58,44,41,40,39,38,38]
-```
+![diagram](./images/Analysis_Physiqube_summary-6.png)
 
 
 
@@ -230,23 +108,7 @@ bar [128,105,98,96,95,82,82,63,58,44,41,40,39,38,38]
 
 
 
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 400
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "Number lines per public method"
-x-axis [RegisterAuthentication,OnException,AddSwagger,Handle,Handle,Handle,Handle,LogCyclingAsync,GetRidesAsync,LogWalkingAsync,GetWalkingActivitiesAsync,LogRunAsync,GetRunningActivitiesAsync,ShowActivityLogAsync,Equals]
-y-axis "" 0--> 47
-bar [47,33,32,30,28,28,21,20,20,17,17,17,17,17,14]
-```
+![diagram](./images/Analysis_Physiqube_summary-7.png)
 
 
 
@@ -257,23 +119,7 @@ bar [47,33,32,30,28,28,21,20,20,17,17,17,17,17,14]
 ### Assemblies with References
 
 
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 160
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "References per assembly"
-x-axis [Physicube.Application,Physiqube.Domain,Physiqube.Common]
-y-axis "" 0--> 103
-bar [103,42,3]
-```
+![diagram](./images/Analysis_Physiqube_summary-8.png)
 
 
 
@@ -281,23 +127,7 @@ bar [103,42,3]
 
 
 
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 340
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-
-xychart-beta horizontal
-title "References per class"
-x-axis [ActivityRepository,LogCyclingActivityHandler,RegisterHandler,LogRunningActivityHandler,LogWalkingActivityHandler,AthleteRepository,WebApplicationExtensions,ActivitiesController,Cycling,PhysiqubeUoW,AthletesController,PhysiqubeDbContext]
-y-axis "" 0--> 82
-bar [82,12,12,9,9,8,4,3,3,3,2,1]
-```
+![diagram](./images/Analysis_Physiqube_summary-9.png)
 
 
 
@@ -307,27 +137,14 @@ bar [82,12,12,9,9,8,4,3,3,3,2,1]
 
 ### Commits per year 
 
-```mermaid
-xychart-beta
-title "Commits per year (folder and csproj)"
-x-axis [2024]
-y-axis "" 0--> 5
-bar [5]
-bar [5]
-```
+![diagram](./images/Analysis_Physiqube_summary-10.png)
 
 ### Most Commits per file
 
 
 
 ### (Most commits 1 , median 1 )
-```mermaid
-    xychart-beta horizontal
-    title "Top Commits per file"
-    x-axis [IActivityRepository.cs,IAthleteRepository.cs,IUnitOfWork.cs,ActivityLog.cs,CyclingActivity.cs,GetRides.cs,LogCyclingActivity.cs,GetActivityLog.cs,GetRunningActivities.cs,LogRunningActivity.cs,RunningActivity.cs,GetWalkingActivities.cs,LogWalkingActivity.cs,WalkingActivity.cs,ChangeAthleteBasicInfo.cs,ChangeAthleteBodyInfo.cs,ChangeAthleteLocation.cs,DisplayAthleteProfile.cs,ServiceCollectionExtensions.cs,CurrentAthlete.cs]
-    bar [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]
-    line [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]
-```
+![diagram](./images/Analysis_Physiqube_summary-11.png)
 
 <table>
     <thead>
@@ -469,14 +286,7 @@ bar [5]
 
 
 
-```mermaid
-xychart-beta
-title "Commits with max files per year (line is median)"
-x-axis [2024]
-y-axis "" 0--> 29
-bar [28]
-line [12]
-```
+![diagram](./images/Analysis_Physiqube_summary-12.png)
 
 <table>
     <thead>
@@ -499,24 +309,7 @@ line [12]
 ### Commits with max files 
 
 
-```mermaid
----
-config:
-    xyChart:
-        width: 900
-        height: 200
-    themeVariables:
-        xyChart:
-            titleColor: "#ff0000"
----
-xychart-beta horizontal
-title "Max Commits for all years( line is median)"
-x-axis [cefd7c6c9a4b13b88b6e92fb238ebff6c1fbe2e1,cefd7c6c9a4b13b88b6e92fb238ebff6c1fbe2e1,cefd7c6c9a4b13b88b6e92fb238ebff6c1fbe2e1,cefd7c6c9a4b13b88b6e92fb238ebff6c1fbe2e1,cefd7c6c9a4b13b88b6e92fb238ebff6c1fbe2e1]
-y-axis "" 0--> 30
-bar [28,19,12,12,8]
-line [12,12,12,12,12]
-
-```
+![diagram](./images/Analysis_Physiqube_summary-13.png)
 
 
 <table>
