@@ -19,7 +19,7 @@
 [Major version differs](pathname:///docs/Analysis/CAP/DisplayAllVersions) <Highlight color='red'>43</Highlight>
 )
 
-        [Most public classes](pathname:///docs/Analysis/CAP/summaryPublicClasses)
+[Most public classes](pathname:///docs/Analysis/CAP/summaryPublicClasses)
 :DotNetCore.CAP 50
 
 

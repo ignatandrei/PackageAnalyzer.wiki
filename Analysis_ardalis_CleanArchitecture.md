@@ -19,7 +19,7 @@
 [Assembly with most references](pathname:///docs/Analysis/Clean.Architecture/summaryProjectReferences)
 : Clean.Architecture.Core 21
 
-        [Most public classes](pathname:///docs/Analysis/Clean.Architecture/summaryPublicClasses)
+[Most public classes](pathname:///docs/Analysis/Clean.Architecture/summaryPublicClasses)
 :Clean.Architecture.UseCases 12
 
 

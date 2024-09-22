@@ -19,7 +19,7 @@
 [Assembly with most references](pathname:///docs/Analysis/NimblePros.SampleToDo/summaryProjectReferences)
 : NimblePros.SampleToDo.Core 89
 
-        [Most public classes](pathname:///docs/Analysis/NimblePros.SampleToDo/summaryPublicClasses)
+[Most public classes](pathname:///docs/Analysis/NimblePros.SampleToDo/summaryPublicClasses)
 :NimblePros.SampleToDo.UseCases 33
 
 

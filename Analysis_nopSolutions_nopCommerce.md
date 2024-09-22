@@ -2,7 +2,7 @@
 
 # Url: https://github.com/nopSolutions/nopCommerce
 
-:::summary
+
 
 [Number projects](pathname:///docs/Analysis/NopCommerce/ProjectRelation) : 28
 ([tests](pathname:///docs/Analysis/NopCommerce/TestProjects) : 1,
@@ -24,7 +24,6 @@ The commit with max files ( 4387  ) is sha 328a4fb9ddfc581fc035c47a60d35f2461a57
 
 The file with most commits ( 938 ) is src\Presentation\Nop.Web\src/Presentation/Nop.Web/App_Data/Localization/defaultResources.nopres.xml
 
-:::
 
 ## 27 Projects
 

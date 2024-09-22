@@ -2,7 +2,7 @@
 
 # URL: https://github.com/rafaelfgx/Architecture
 
-:::summary
+
 
 [Number projects](pathname:///docs/Analysis/Architecture/ProjectRelation) : 5
 ([tests](pathname:///docs/Analysis/Architecture/TestProjects) : 0,
@@ -24,7 +24,6 @@ The commit with max files ( 85  ) is sha bf6edda5dad1cba410c7814f5d6fb373f5b7c29
 
 The file with most commits ( 1 ) is D:\gth\Architecture\source\Application\source/Application/Architecture.Application.csproj
 
-:::
 
 ## 5 Projects
 
