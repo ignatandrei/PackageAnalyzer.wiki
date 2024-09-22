@@ -33,11 +33,11 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 ## 29 Projects without tests
 
-![diagram](./Analysis_ardalis_CAP-1.png)
+![diagram](./images/Analysis_ardalis_CAP-1.png)
 
 ## Projects with tests
 
-![diagram](./Analysis_ardalis_CAP-2.png)
+![diagram](./images/Analysis_ardalis_CAP-2.png)
 
 ## 43 Packages with major version different
 <table>
@@ -317,7 +317,7 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 
         
-![diagram](./Analysis_ardalis_CAP-3.png)
+![diagram](./images/Analysis_ardalis_CAP-3.png)
 
 
 
@@ -326,7 +326,7 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 
         
-![diagram](./Analysis_ardalis_CAP-4.png)
+![diagram](./images/Analysis_ardalis_CAP-4.png)
 
 
 
@@ -335,7 +335,7 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 
         
-![diagram](./Analysis_ardalis_CAP-5.png)
+![diagram](./images/Analysis_ardalis_CAP-5.png)
 
 
 ## Lines summary
@@ -343,14 +343,14 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 ### Assemblies with most lines in public classses
 
 
-![diagram](./Analysis_ardalis_CAP-6.png)
+![diagram](./images/Analysis_ardalis_CAP-6.png)
 
 
 
 ### Public Classes with most lines
 
 
-![diagram](./Analysis_ardalis_CAP-7.png)
+![diagram](./images/Analysis_ardalis_CAP-7.png)
 
 
 
@@ -359,7 +359,7 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 
 
-![diagram](./Analysis_ardalis_CAP-8.png)
+![diagram](./images/Analysis_ardalis_CAP-8.png)
 
 
 
@@ -382,14 +382,14 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 ### Commits per year 
 
-![diagram](./Analysis_ardalis_CAP-9.png)
+![diagram](./images/Analysis_ardalis_CAP-9.png)
 
 ### Most Commits per file
 
 
 
 ### (Most commits 82 , median 3 )
-![diagram](./Analysis_ardalis_CAP-10.png)
+![diagram](./images/Analysis_ardalis_CAP-10.png)
 
 <table>
     <thead>
@@ -477,7 +477,7 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 
 
 
-![diagram](./Analysis_ardalis_CAP-11.png)
+![diagram](./images/Analysis_ardalis_CAP-11.png)
 
 <table>
     <thead>
@@ -542,7 +542,7 @@ The file with most commits ( 82 ) is D:\gth\CAP\build\build/version.props
 ### Commits with max files 
 
 
-![diagram](./Analysis_ardalis_CAP-12.png)
+![diagram](./images/Analysis_ardalis_CAP-12.png)
 
 
 <table>
