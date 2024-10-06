@@ -23,8 +23,9 @@ Can be console, winforms, windows api, mobile , services ... Important is that t
 
 ## Test Projects 
 
-     TODO 
+The application shows test projects and the projects that are tested.
 
+![diagram](./images/test.png)
 
 
 
