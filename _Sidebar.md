@@ -18,6 +18,18 @@
 
 [Commits per year and folder](Feature06_CommitsPerYearAndFolder)
 
+[Root ,Base and Test Projects](Feature07_RootAndBaseProjects.md)
+
+[Cyclomatic Complexity](Feature08_CyclomaticComplexity)
+
+[Maintanability](Feature09_Maintainability)
+
+[Class Coupling](Feature10_ClassCoupling)
+
+[Lines of code](Feature11_ExecLines)
+
+[Licenses](Feature12_Licenses)
+
 # Examples
 
 ## [Architecture Examples](./ArchitectureExamples) 
