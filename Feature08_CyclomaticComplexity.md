@@ -18,8 +18,9 @@ Also , you can see on which methods you should focus to refactor - the ones with
 ![diagram](./images/CycMethod.png)
 
 
-TODO - add more details about the cyclomatic complexity and how to refactor the code to reduce it.
- 
+https://learn.microsoft.com/en-us/visualstudio/code-quality/code-metrics-cyclomatic-complexity?view=vs-2022
+
+
 
 
 
