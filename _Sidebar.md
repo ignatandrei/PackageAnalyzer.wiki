@@ -18,7 +18,7 @@
 
 [Commits per year and folder](Feature06_CommitsPerYearAndFolder)
 
-[Root ,Base and Test Projects](Feature07_RootAndBaseProjects.md)
+[Root ,Base and Test Projects](Feature07_RootAndBaseProjects)
 
 [Cyclomatic Complexity](Feature08_CyclomaticComplexity)
 
