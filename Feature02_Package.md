@@ -14,7 +14,7 @@ Also,you can see to which project the package belongs to.
 ### List of packages
 
 You can see the list of the packages for a solution and the project that it belongs to.
-[[./images/Feature02_listpackages.png]]
+[[images/Feature02_listpackages.png]]
 
 For more details, please see 
 https://ignatandrei.github.io/PackageAnalyzer/NetPackageAnalyzer_summary.html#packages-per-project-table
@@ -22,10 +22,10 @@ https://ignatandrei.github.io/PackageAnalyzer/NetPackageAnalyzer_summary.html#pa
 ### Vulnerable/outdated/deprecated packages
 
 You can see also the list of vulnerable packages, outdated packages, and deprecated packages.
-[[./images/Feature02_vulnerable.png]]
+[[images/Feature02_vulnerable.png]]
 
 Also, you can expand the package to see to which project it belongs and how.
-[[./images/Feature02_vulnerable_expand.png]]
+[[images/Feature02_vulnerable_expand.png]]
 
 For more details, please see https://ignatandrei.github.io/PackageAnalyzer/NetPackageAnalyzer_summary.html#packages-with-outdated
 
