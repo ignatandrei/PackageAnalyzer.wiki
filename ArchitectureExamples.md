@@ -12,5 +12,7 @@
 ## 9. [Clean Architecture App Template ](./Analysis_Physiqube_summary)
 ## 10. [Clean Architecture](./Analysis_ardalis_CleanArchitecture)
 ## 11. [Clean Architecture TODO](./Analysis_ardalis_CleanArchitecture_TODO)
-## 12. [Booking Microservices](./Analysis_meysamhadeli_booking_microservices)
+<!-- TODO blog -->
+## 12. [Booking Microservices](./meysamhadeli_booking-microservices-sample_summary)
 ## 13. [Microservices POC](./asc-lab_DotNetMicroservicesPoc_summary)
+## 14. [Akka](./Aaronontheweb_Akka.CQRS_summary)
