@@ -45,18 +45,6 @@ URL: https://attachments.convertkitcdnm.com/1438926/4b671908-1a19-4551-9fac-7248
 ### Number lines per method
 ![Number-exec-lines-per-method](./images_CleanArchitecture_summary/Number-exec-lines-per-method.png)
 
-
-
-## Commits
-
-### File with most commits
-
-![Files-with-commits](./images_CleanArchitecture_summary/Files-with-commits.png)
-
-### Commits per year and project
-
-![Commits per year and project](./images_CleanArchitecture_summary/commits-year-project.png)
-
 ## Packages
 
 ### Major version differs
