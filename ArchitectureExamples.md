@@ -16,4 +16,5 @@
 ## 13. [Microservices POC](./asc-lab_DotNetMicroservicesPoc_summary)
 ## 14. [Akka](./Aaronontheweb_Akka.CQRS_summary)
 ## 15. [Equinox](./EduardoPires_Equinox_summary)
+## 16. [Clean Architecture](./MilanJovanovic_CleanArchitecture_summary)
 <!-- TODO blog -->
