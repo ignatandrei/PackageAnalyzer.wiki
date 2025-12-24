@@ -4,7 +4,7 @@
 
 [[Installation]]
 
-[Project](Feature01_Projects)
+[Project](Feature01_Project)
 
 [Package](Feature02_Package)
 
