@@ -10,7 +10,7 @@
 
 [Package](Feature02_Package)
 
-[Package](Feature02_Package_MajorDiffers)
+[Major version Package differs](Feature02_Package_MajorDiffers)
 
 [Commits](Feature03_Commit)
 
