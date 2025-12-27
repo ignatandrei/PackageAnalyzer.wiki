@@ -6,6 +6,8 @@
 
 [Project](Feature01_Project)
 
+[Project](Feature01_ProjectStack)
+
 [Package](Feature02_Package)
 
 [Commits](Feature03_Commit)
