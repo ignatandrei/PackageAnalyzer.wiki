@@ -6,7 +6,7 @@
 
 [Project](Feature01_Project)
 
-[Project](Feature01_ProjectStack)
+[StackTower](Feature01_ProjectStack)
 
 [Package](Feature02_Package)
 
