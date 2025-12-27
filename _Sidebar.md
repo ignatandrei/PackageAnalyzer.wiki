@@ -10,6 +10,8 @@
 
 [Package](Feature02_Package)
 
+[Package](Feature02_Package_MajorDiffers)
+
 [Commits](Feature03_Commit)
 
 [Public Classes](Feature04_PublicClassesProject)
