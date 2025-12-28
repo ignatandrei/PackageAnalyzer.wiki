@@ -6,8 +6,10 @@
 
 The program can show you dependency matrix of projects
 
+![diagram](./images/Feature_Matrix_01.png)
 
 
+The old one, below, is deprecated
 ![diagram](./images/Feature_Matrix.png)
 
 
